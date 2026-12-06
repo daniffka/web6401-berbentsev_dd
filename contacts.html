@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>FIT - Контакты</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="header">
+        <p class="header__logo">FIT<span class="header__logo-dot">.</span></p>
+        <nav class="header__nav">
+            <a class="header__link" href="index.html">Главная</a>
+            <a class="header__link" href="prices.html">Абонементы</a>
+            <a class="header__link" href="schedule.html">Расписание</a>
+            <a class="header__link header__link--active" href="contacts.html">Контакты</a>
+            <a class="header__link" href="signup.html">Запись</a>
+        </nav>
+    </header>
+
+    <main class="page">
+        <h1>Контакты</h1>
+
+        <div class="card">
+            <p class="card__text"><strong>Адрес:</strong> г. Самара, ул. Спортивная, д. 1</p>
+            <p class="card__text"><strong>Телефон:</strong> +7 (846) 000-00-00</p>
+        </div>
+
+        <h2>Часы работы</h2>
+        <table class="table"><thead>
+            <tr class="table__row">
+                <th class="table__cell table__cell--head table__cell--left">Зона</th>
+                <th class="table__cell table__cell--head table__cell--center">Будни</th>
+                <th class="table__cell table__cell--head table__cell--right">Выходные</th>
+            </tr></thead><tbody id="hours"></tbody></table>
+        <p id="hours-status" role="status">Загрузка часов работы…</p>
+    </main>
+
+    <footer class="footer">
+        <p>Лабораторная работа №5</p>
+    </footer>
+<script src="hours.js"></script></body>
+</html>
